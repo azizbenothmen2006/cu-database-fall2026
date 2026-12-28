@@ -1,3 +1,4 @@
+Team project by Aya Hassen and Aziz Ben Othman. Commits by azizbo1 are my work (my university account).
 A project for area 1, "SQL that saves you work" for the [MariaDB student database projects, 2026-09](https://mariadb.org/bachelor_hackathon_2026-09/).
 
 # SQL that saves you work: UUID, INET4 and RETURNING in MariaDB
